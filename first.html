@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alogrithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h1>Sorting Visualizer</h1>
+        <p class="startP">Exlore how Sorting Algorithms work</p>
+        <div class="firstBox">
+            <div class="selection">
+                <select class="sorT">
+                    <option selected>Bubble Sort</option>
+                    <option>Selection Sort</option>
+                    <option>Merge Sort</option>
+                    <option>Quick Sort</option>
+                </select>
+            </div>
+            <label>Size</label>
+            <input type="range" class="sizeSlider" min="10" max="100" value="50"/>
+            <label>Speed</label>
+            <input type="range" id="speedSlider" min="10" max="100" value="50"/>
+            
+            <div class="btnFbox">
+                <button class="genBtn">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    Generate Array
+                </button>
+                <button class="Sort">
+                    <i class="fa-solid fa-play"></i>
+                    Sort
+                </button>
+                <button id="pause">
+                    <i class="fa-solid fa-pause"></i>
+                    Pause
+                </button>
+    
+            </div>
+
+        </div>
+        <div class="secondbox">
+            <div class="compare sec">
+                COMPARISONS
+                <p id="compareCount">0</p>
+            </div>
+            <div class="swapping sec">
+                <p id="swaps">SWAPS</p>
+                <p id="swapCount">0</p>
+            </div>
+            <div class="timing sec">
+                TIMING
+                <p id="timeCount">0.0s</p>
+            </div>
+            <div class="complex sec">
+                COMPLEXITY
+                <p id="complexity">O(n^2)</p>
+            </div>
+        </div>
+        <div class="thirdbox" id="array-container">  
+        </div>
+        <div class="msgbox">
+            <h3 id="firstMsg">How does this Bubble Sort works?</h3>
+            <p id="secondMsg">Bubble sort compares Adjacent elements and swaps them if they are in wrong order.this process is repeated until the array is sorted</p>
+        </div>
+    </div>
+
+
+    <script src="first.js"></script>
+</body>
+</html>
